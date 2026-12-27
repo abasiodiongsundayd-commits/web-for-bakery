@@ -174,7 +174,7 @@ function checkout(){
 
   // PUT YOUR WHATSAPP NUMBER HERE - no +, no space, with 234
   // Example: if your number na 0803 123 4567, write 2348031234567
-  const myNumber = "2439166800985";
+  const myNumber = "2349166800985";
 
   window.open("https://wa.me/" + myNumber + "?text=" + encodeURIComponent(msg), "_blank");
 
